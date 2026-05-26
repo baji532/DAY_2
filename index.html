@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of Chocolates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The World of Chocolate</h1>
+        <p>Discover the rich history and unique profiles of your favorite treats.</p>
+    </header>
+
+    <main class="chocolate-container">
+        <!-- Milk Chocolate -->
+        <div class="choco-card" id="milk">
+            <div class="choco-header">
+                <h2>Milk Chocolate</h2>
+                 <img src="photos/milk chocloate.png">
+            </div>
+            <div class="choco-body">
+                <p>Creamy and sweet, combining cocoa, sugar, and milk.</p>
+                <button class="info-btn" onclick="showMessage('milk')">View Details</button>
+            </div>
+        </div>
+
+        <!-- Dark Chocolate -->
+        <div class="choco-card" id="dark">
+            <div class="choco-header">
+                <h2>Dark Chocolate</h2>
+                <img src="Dark choco.png" class="ab">
+            </div>
+            <div class="choco-body">
+                <p>Rich and intense, loaded with antioxidants and pure cocoa.</p>
+                <button class="info-btn" onclick="showMessage('dark')">View Details</button>
+            </div>
+        </div>
+
+        <!-- White Chocolate -->
+        <div class="choco-card" id="white">
+            <div class="choco-header">
+                <h2>White Chocolate</h2>
+                <img src="photos/white chocolate.png">
+            </div>
+            <div class="choco-body">
+                <p>Sweet and buttery, made from cocoa butter, sugar, and milk.</p>
+                <button class="info-btn" onclick="showMessage('white')">View Details</button>
+            </div>
+        </div>
+
+        <!-- Ruby Chocolate -->
+        <div class="choco-card" id="ruby">
+            <div class="choco-header">
+                 
+                <h2>Ruby Chocolate</h2>
+                <img src="photos/ruby chocolate.png">
+            </div>
+            <div class="choco-body">
+                <p>The newest type, naturally pink with a berry-fruit flavor.</p>
+                <button class="info-btn" onclick="showMessage('ruby')">View Details</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Message Display Area -->
+    <div id="info-display" class="hidden">
+        <p id="display-text">Click a button to learn more!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
